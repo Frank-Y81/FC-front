@@ -1,0 +1,34 @@
+<!--pages/settings/settings.wxml-->
+<view class="settings-page">
+<!-- 顶部导航栏 -->
+  <top-bar title="设置"/>
+  
+  <!-- 内容区域 -->
+  <scroll-view class="content" scroll-y="true" enhanced="true" show-scrollbar="false">
+    <!-- 设置选项网格 -->
+    <view class="settings-grid">
+      <view class="setting-item" wx:for="{{settingsList}}" wx:key="id" data-id="{{item.id}}" bindtap="onSettingTap">
+        <view class="item-card">
+          <image src="{{item.icon}}" mode="aspectFit" class="item-icon" wx:if="{{item.icon}}"/>
+          <view class="item-icon-placeholder" wx:else>
+            <view class="icon-circle"></view>
+          </view>
+          <view class="item-title">{{item.title}}</view>
+          <view class="item-desc">{{item.desc}}</view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 底部按钮区域 -->
+    <view class="bottom-buttons">
+      <view class="switch-btn" bindtap="switchAccount">
+        <image src="https://miniprogram-img-1422554268.cos.ap-guangzhou.myqcloud.com/icon/switch.svg" mode="aspectFit" class="btn-icon"/>
+        <text class="btn-text">切换账号</text>
+      </view>
+      <view class="logout-btn" bindtap="logout">
+        <image src="https://miniprogram-img-1422554268.cos.ap-guangzhou.myqcloud.com/icon/logout.png" mode="aspectFit" class="btn-icon"/>
+        <text class="btn-text">退出登录</text>
+      </view>
+    </view>
+  </scroll-view>
+</view>

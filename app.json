@@ -1,0 +1,55 @@
+{
+  "cloud": true,
+  "pages": [
+    "pages/index/index",
+    "pages/welcome/welcome",
+    "pages/phone-number-login/login",
+    "pages/agreement/agreement",
+    "pages/first-login/first-login",
+    "pages/wait-for-weixin/wait",
+    "pages/choose-recipes/choose-recipes",
+    "pages/start-guide/guide",
+    "pages/community/community",
+    "pages/mine/mine",
+    "pages/settings/settings",
+    "pages/recipe-detail/recipe-detail",
+    "pages/user/user",
+    "pages/profile-setting/profile",
+    "pages/preference-setting/preference",
+    "pages/help-center/help",
+    "pages/feedback/feedback",
+    "pages/post/post",
+    "pages/account-management/account",
+    "pages/history/history",
+    "pages/ingredients-storage/storage",
+    "pages/add-ingredients/add"
+  ],
+  "tabBar": {
+    "custom": true,
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/community/community",
+        "text": "社区"
+      },
+      {
+        "pagePath": "pages/mine/mine",
+        "text": "我的"
+      }
+    ]
+  },
+  "entryPagePath": "pages/welcome/welcome",
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Weixin",
+    "navigationStyle": "custom",
+    "navigationBarBackgroundColor": "#ffffff",
+    "enablePullDownRefresh": false
+  },
+  "usingComponents": {},
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}
